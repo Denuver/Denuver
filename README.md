@@ -1,6 +1,6 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=denuver"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=denuver&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112422519%3Fu%3Da69c6ee7a87186ffcc66593fadabc619062ea5fb%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=denuver&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112422519%3Fu%3Da69c6ee7a87186ffcc66593fadabc619062ea5fb%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Denuver's projects" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=denuver&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112422519%3Fu%3Da69c6ee7a87186ffcc66593fadabc619062ea5fb%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Projects Map" />
 </picture></a>
 
 <picture>
