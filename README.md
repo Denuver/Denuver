@@ -25,4 +25,3 @@
   <img src="https://www.gitskins.com/api/section/atlas-log?username=denuver&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-
